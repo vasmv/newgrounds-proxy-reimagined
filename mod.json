@@ -1,8 +1,8 @@
 {
-	"geode": "5.10.1",
-	"version": "v1.0.3",
+	"geode": "6.1.0",
+	"version": "v1.0.4",
 	"id": "dankmeme.newgrounds-proxy-reimagined",
-	"name": "Newgrounds Proxy Reimagined",
+	"name": "Newgrounds Proxy Reimagined 2.2091 fix",
 	"developers": [
 		"dankmeme",
 		"relative"
@@ -10,9 +10,9 @@
 	"description": "Uses Cloudflare (and a custom server) to cache songs from Newgrounds",
 	"gd": {
 		"android": "*",
-		"win": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
+		"win": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
 	"links": {
 		"source": "https://github.com/dankmeme01/newgrounds-proxy-reimagined"
